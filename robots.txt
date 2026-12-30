@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://surgepikemantag.github.io/team-fortress-2-config-manager/sitemap.xml
